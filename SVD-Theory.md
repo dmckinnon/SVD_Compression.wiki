@@ -1,1 +1,6 @@
-theory
+Caveat: this page assumes a familiarity with basic linear algebra like matrix operations, etc. 
+
+The singular value decomposition is the factorisation of a matrix _A_ into the product of three matrices _A_ = _U__D__V_.transpose(). _D_ is a diagonal matrix, and the columns of _U_ and _V_ are orthonormal, which means they are all of unit length, and orthogonal. The values of _D_ are called the **singular values**, and columns of _V_ are the **left singular vectors**, and the columns of _U_ are the **right singular vectors**. This can be done for any matrix, and is a useful technique for finding the 'inverse' of a matrix that is non-invertible - called the **pseudoinverse**. But I digress. Let's focus on the singular values and vectors. What are these?
+
+The best intuitive explanation I've heard, [among many](https://www.quora.com/What-is-an-intuitive-explanation-of-singular-value-decomposition-SVD), is that the left singular vectors are **contributions** to the matrix _A_, with some vectors contributing 'more' than others. The [opening chapter of this book](https://www.cs.cmu.edu/~venkatg/teaching/CStheory-infoage/book-chapter-4.pdf), and in particular section 1.1, gives a good explanation of this, and I'll try my best to present that in my own words. 
+
