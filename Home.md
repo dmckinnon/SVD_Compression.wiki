@@ -1,3 +1,5 @@
-Theory behind SVD
+Singular Value Decomposition (SVD) is a technique for any matrix to be decomposed into a more workable form. One major use case for this is to be able to approximate the original matrix. SVD breaks a matrix down into its **singular values** and **singular vectors**, and by using only the few biggest of these, we can get an approximation to varying degrees of accuracy of the original matrix. Where this comes into play is where we might have a 1000x2000 matrix of customers and products, and we want to know the most popular products for customers. We can get the top _n_ singular values, approximate the matrix, and viola!
+Or we might have a 640x480 image - a 2D array of numbers, which is a matrix - and we want to store it using less memory, and we're ok sacrificing some quality. So we use only a few singular values to approximate it. 
 
-Image Compression
+This is just a quick overview, and for more detail into the [theory behind SVD](https://github.com/dmckinnon/SVD_Compression/wiki/SVD-Theory), and [how the image compression code works](https://github.com/dmckinnon/SVD_Compression/wiki/Image-compression), see the other two pages in the wiki
+
