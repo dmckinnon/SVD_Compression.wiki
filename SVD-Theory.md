@@ -4,3 +4,4 @@ The singular value decomposition is the factorisation of a matrix _A_ into the p
 
 The best intuitive explanation I've heard, [among many](https://www.quora.com/What-is-an-intuitive-explanation-of-singular-value-decomposition-SVD), is that the left singular vectors are **contributions** to the matrix _A_, with some vectors contributing 'more' than others. The [opening chapter of this book](https://www.cs.cmu.edu/~venkatg/teaching/CStheory-infoage/book-chapter-4.pdf), and in particular section 1.1, gives a good explanation of this, and I'll try my best to present that in my own words. 
 
+Let's define the **singular vectors** of a _n_ x _d_ matrix _A_. Let's say we are computing _A_**v** for some vector **v**, and for simplicity let's say **v** is of length 1 - that is, |**v**| = 1. If we want it to be more, we multiply by a scalar, but that doesn't affect the following. 
